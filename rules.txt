@@ -4,7 +4,7 @@
 --filter-tcp=443 --filter-l7=tls --hostlist-domains=youtube.com,googleapis.com,googleusercontent.com,ggpht.com,ytimg.com --lua-desync=fake:blob=fake_default_tls:tcp_md5:ip6_hopbyhop:repeats=1 --lua-desync=multisplit:pos=2
 
 --new
---filter-tcp=443 --filter-l7=tls --hostlist-domains=googlevideo.com,nhacmp3youtube.com --lua-desync=fake:blob=fake_default_tls:tcp_md5:ip6_hopbyhop:repeats=1 --lua-desync=multisplit:pos=1:seqovl=568 --lua-desync=wssize:wsize=1:scale=1
+--filter-tcp=443 --filter-l7=tls --hostlist-domains=googlevideo.com,nhacmp3youtube.com --lua-desync=fake:blob=fake_default_tls:ttl=5:repeats=6 --lua-desync=multisplit:pos=sniext+1
 
 --new
 --filter-udp=443 --filter-l7=quic --hostlist-domains=googlevideo.com,nhacmp3youtube.com --lua-desync=drop
