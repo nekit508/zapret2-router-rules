@@ -1,7 +1,7 @@
 --filter-tcp=443 --filter-l7=tls --hostlist-domains=googlevideo.com --ipcache-hostname --lua-desync=fake:blob=fake_default_tls:tls_mod='rnd,dupsid,padencap':desync.reasm_data --lua-desync=multisplit:pos=10:seqovl=1:seqovl_pattern=fake_default_tls
 
 --new
---filter-tcp=443 --filter-l7=tls --hostlist-domains=googleusercontent.com --in-range=-s1 --lua-desync=oob:urp=midsld
+--filter-tcp=443 --filter-l7=tls --hostlist-domains=googleusercontent.com --payload=tls_client_hello --lua-desync=tcpseg:pos=0,midsld:ip_id=rnd:repeats=1
 
 --new
 --filter-udp=443 --filter-l7=quic --hostlist-domains=youtube.com,googlevideo.com,googleapis.com,googleusercontent.com,ggpht.com,ytimg.com,nhacmp3youtube.com --lua-desync=drop
