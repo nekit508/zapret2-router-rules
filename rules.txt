@@ -4,4 +4,4 @@
 --filter-tcp=443 --filter-l7=tls --hostlist-domains=googleusercontent.com --payload=tls_client_hello --lua-desync=tcpseg:pos=0,midsld:ip_id=rnd:repeats=1
 
 --new
---filter-udp=443 --filter-l7=quic --hostlist-domains=youtube.com,googlevideo.com,googleapis.com,googleusercontent.com,ggpht.com,ytimg.com,nhacmp3youtube.com --lua-desync=drop
+--filter-udp=443 --hostlist-domains=youtube.com,googlevideo.com,googleapis.com,googleusercontent.com,ggpht.com,ytimg.com,nhacmp3youtube.com --lua-desync=drop
