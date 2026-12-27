@@ -1,4 +1,4 @@
---filter-tcp=443 --filter-l7=tls --hostlist-domains=googlevideo.com --lua-desync=wssize:wsize=1:scale=6 --payload=tls_client_hello --lua-desync=multidisorder:pos=1,midsld,1220
+--filter-tcp=443 --filter-l7=tls --hostlist-domains=googlevideo.com --payload=tls_client_hello --lua-desync=luaexec:code=desync.patmod=tls_mod(fake_default_tls,'rnd,dupsid,padencap',desync.reasm_data) --lua-desync=tcpseg:pos=0,-1:seqovl=#patmod:seqovl_pattern=patmod --lua-desync=drop
 
 --new
 --filter-tcp=443 --filter-l7=tls --hostlist-domains=googleusercontent.com --payload=tls_client_hello --lua-desync=tcpseg:pos=0,midsld:ip_id=rnd:repeats=1
