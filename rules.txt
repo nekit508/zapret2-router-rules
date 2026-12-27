@@ -1,5 +1,5 @@
 --new
---filter-tcp=443 --filter-l7=tls --hostlist-domains=googlevideo.com --ip-id=zero --lua-desync=hostfakesplit:host=google.com:midhost=host-2:seqovl=sniext+3:seqovl_pattern=tls_clienthello:badsum:tcp_md5:tcp_ts_up
+--filter-tcp=443 --filter-l7=tls --hostlist-domains=googlevideo.com --lua-desync=hostfakesplit:host=google.com:midhost=host-2:seqovl=sniext+3:seqovl_pattern=tls_clienthello:ip_id=zero:badsum:tcp_md5:tcp_ts_up
 
 --new
 --filter-udp=443 --filter-l7=quic --hostlist-domains=youtube.com,googlevideo.com,googleapis.com,googleusercontent.com,ggpht.com,ytimg.com,nhacmp3youtube.com --lua-desync=drop
