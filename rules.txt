@@ -1,4 +1,4 @@
---filter-tcp=443 --filter-l7=tls --hostlist-domains=googlevideo.com --ipcache-hostname --lua-desync=multisplit:pos=1,sniext+1
+--filter-tcp=443 --filter-l7=tls --hostlist-domains=googlevideo.com --ipcache-hostname --lua-desync=multidisorder:pos=1,sniext+1:seqovl=568:seqovl_pattern=fake_default_tls
 
 --new
 
